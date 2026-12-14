@@ -1,4 +1,4 @@
-FROM golang:1.26.9-bookworm AS dev
+FROM golang:1.26.11-bookworm AS dev
 
 FROM dev AS build
 ARG VERSION="local"
